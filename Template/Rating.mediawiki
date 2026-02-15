@@ -1,6 +1,6 @@
 <includeonly>{{#set:
-|Rating subject={{{Subject|}}}
+|Rating subject={{#replace:{{#replace:{{#replace:{{{Subject|}}}|]||}}|[||}}|{{!}}||}}
 |Rating value={{{Value|}}}
-|Rating user={{{User|}}}
-}}This is an internal page used to store a rating for [[Special:Redirect/page/{{{Subject|}}}|this]] page.
+|Rating user={{#replace:{{#replace:{{#replace:{{{User|}}}|]||}}|[||}}|{{!}}||}}
+}}This is an internal page used to store a rating for [[Special:Redirect/page/{{#replace:{{#replace:{{{Subject|}}}|<|&lt;}}|>|&gt;}}|this]] page.
 </includeonly><noinclude>[[Category:RatingsBook]]</noinclude>

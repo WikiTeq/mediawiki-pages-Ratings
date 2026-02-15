@@ -1,1 +1,1 @@
-<includeonly>{{#ask: [[Rating subject::{{{1}}}]] [[Rating user::{{{2}}}]] |mainlabel=- |?Rating value=}}</includeonly><noinclude>[[Category:RatingsBook]]</noinclude>
+<includeonly>{{#ask: [[Rating subject::{{#replace:{{#replace:{{#replace:{{{1|}}}|]||}}|[||}}|{{!}}||}}]] [[Rating user::{{#replace:{{#replace:{{#replace:{{{2|}}}|]||}}|[||}}|{{!}}||}}]] |mainlabel=- |?Rating value=}}</includeonly><noinclude>[[Category:RatingsBook]]</noinclude>
