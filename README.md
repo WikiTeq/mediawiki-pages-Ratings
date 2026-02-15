@@ -8,6 +8,7 @@ Requirements
 * [SemanticResultFormats](https://www.mediawiki.org/wiki/Extension:Semantic_Result_Formats)
 * [MyVariables](https://www.mediawiki.org/wiki/Extension:MyVariables)
 * [PageForms](https://www.mediawiki.org/wiki/Extension:Page_Forms)
+* [ParserFunctions](https://www.mediawiki.org/wiki/Extension:ParserFunctions) (with `$wgPFEnableStringFunctions = true` for template sanitization)
 * [PagePort](https://github.com/WikiTeq/PagePort) or [PageExchange](https://www.mediawiki.org/wiki/Extension:Page_Exchange)
 
 Contents
