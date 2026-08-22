@@ -31,9 +31,9 @@ Import via PagePort
 Import pages contents respectively to their namespaces, or use [PagePort](https://github.com/WikiTeq/PagePort) extension for easier importing:
 
 ```
-git clone https://github.com/WikiTeq/mediawiki-ratings.git ~/mediawiki-ratings
+git clone https://github.com/WikiTeq/mediawiki-pages-Ratings.git ~/mediawiki-pages-Ratings
 cd /mediawiki
-php extensions/PagePort/maintenance/importPages.php --source ~/mediawiki-ratings
+php extensions/PagePort/maintenance/importPages.php --source ~/mediawiki-pages-Ratings
 ```
 
 Import via PageExchange
@@ -42,7 +42,7 @@ Import via PageExchange
 Import page contents as a package using [PageExchange](https://www.mediawiki.org/wiki/Extension:Page_Exchange) extension:
 
 * Make sure you have the PageExchange extension installed
-* Add the following line to the bottom of your `LocalSettings.php` file: `$wgPageExchangePackageFiles[] = 'https://raw.githubusercontent.com/WikiTeq/mediawiki-ratings/master/page-exchange.json';`
+* Add the following line to the bottom of your `LocalSettings.php` file: `$wgPageExchangePackageFiles[] = 'https://raw.githubusercontent.com/WikiTeq/mediawiki-pages-Ratings/master/page-exchange.json';`
 * Navigate to `Special:Packages`
 * Hit `Install` on the package card
 * run `php maintenance/runJobs.php`
